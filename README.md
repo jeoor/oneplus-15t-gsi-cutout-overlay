@@ -4,7 +4,7 @@ KernelSU RRO for restoring the OnePlus 15T display corner, status-bar spacing, a
 
 ## Verified values
 
-These values were read from the original system's effective runtime resources and checked again on the running GSI. The active overlay manager reported this APK as the provider for the overridden resources.
+Corner and cutout values were extracted from the original ColorOS resources and checked on the GSI. Status-bar dimensions are converted for the GSI's 480 dpi default while preserving the OEM physical pixel height. After installing this release, verify the APK as provider with the lookup commands below.
 
 | Resource | Value |
 | --- | --- |
@@ -12,16 +12,16 @@ These values were read from the original system's effective runtime resources an
 | `rounded_corner_radius_top` | `0dip` |
 | `rounded_corner_radius_bottom` | `0dip` |
 | `rounded_corner_content_padding` | `0dip` |
-| `status_bar_height_portrait` | `38.56dip` |
-| `status_bar_height_landscape` | `38.56dip` |
+| `status_bar_height_portrait` | `45.0dip` |
+| `status_bar_height_landscape` | `45.0dip` |
 | `config_mainBuiltInDisplayCutout` | `M -40,0 L -40,135 L 40,135 L 40,0 Z` |
 | `config_mainBuiltInDisplayCutoutRectApproximation` | same cutout path |
 
-The values are device-specific. Check them on another model before using this overlay there.
+The status-bar values are converted for the GSI default density of 480 dpi: the ColorOS value 38.56dp at 560 dpi is about 134.96px, equivalent to 45dp at 480 dpi. Pixel-based corner radius and cutout coordinates remain unchanged. The values are device-specific; check another model before use.
 
 ## Install
 
-1. Download `GsiCutoutOverlay-KSU-v1.0.2.zip` from the Releases page.
+1. Download `GsiCutoutOverlay-KSU-v1.0.3.zip` from the Releases page.
 2. In KernelSU Manager, open **Modules**, choose **Install from storage**, and select the ZIP.
 3. Reboot the GSI.
 4. Verify the overlay and resolved value:
