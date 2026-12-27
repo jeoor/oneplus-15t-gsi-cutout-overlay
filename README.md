@@ -4,7 +4,7 @@ KernelSU RRO for restoring the OnePlus 15T display corner, status-bar spacing, a
 
 ## Verified values
 
-Corner and cutout values were extracted from the original ColorOS resources and checked on the GSI. Status-bar dimensions are converted for the GSI's 480 dpi default while preserving the OEM physical pixel height. After installing this release, verify the APK as provider with the lookup commands below.
+Corner and cutout geometry use original ColorOS values. Status-bar height is adapted for this GSI: portrait 45dp (~135px) matches the cutout inset, while landscape 28dp (84px) matches the default height because the camera cutout rotates to the side. The portrait window already has a 135px cutout inset, so changing its resource does not visibly change the outer frame. After installing this release, verify the APK as provider with the lookup commands below.
 
 | Resource | Value |
 | --- | --- |
@@ -13,15 +13,15 @@ Corner and cutout values were extracted from the original ColorOS resources and 
 | `rounded_corner_radius_bottom` | `0dip` |
 | `rounded_corner_content_padding` | `0dip` |
 | `status_bar_height_portrait` | `45.0dip` |
-| `status_bar_height_landscape` | `45.0dip` |
+| `status_bar_height_landscape` | `28.0dip` |
 | `config_mainBuiltInDisplayCutout` | `M -40,0 L -40,135 L 40,135 L 40,0 Z` |
 | `config_mainBuiltInDisplayCutoutRectApproximation` | same cutout path |
 
-The status-bar values are converted for the GSI default density of 480 dpi: the ColorOS value 38.56dp at 560 dpi is about 134.96px, equivalent to 45dp at 480 dpi. Pixel-based corner radius and cutout coordinates remain unchanged. The values are device-specific; check another model before use.
+The portrait value is normalized for the GSI 480 dpi scale; the landscape value stays at the 28dp default. Pixel-based corner radius and cutout coordinates remain unchanged. These values are device-specific; check another model before use.
 
 ## Install
 
-1. Download `GsiCutoutOverlay-KSU-v1.0.3.zip` from the Releases page.
+1. Download `GsiCutoutOverlay-KSU-v1.0.4.zip` from the Releases page.
 2. In KernelSU Manager, open **Modules**, choose **Install from storage**, and select the ZIP.
 3. Reboot the GSI.
 4. Verify the overlay and resolved value:

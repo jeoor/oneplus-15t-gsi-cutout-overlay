@@ -5,5 +5,5 @@
     <dimen name="rounded_corner_radius_bottom">0dip</dimen>
     <dimen name="rounded_corner_content_padding">0dip</dimen>
     <dimen name="status_bar_height_portrait">45.0dip</dimen>
-    <dimen name="status_bar_height_landscape">45.0dip</dimen>
+    <dimen name="status_bar_height_landscape">28.0dip</dimen>
 </resources>
