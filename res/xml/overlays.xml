@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<overlay xmlns:android="http://schemas.android.com/apk/res/android">
+    <item target="dimen/rounded_corner_radius" value="@dimen/rounded_corner_radius" />
+    <item target="dimen/rounded_corner_radius_top" value="@dimen/rounded_corner_radius_top" />
+    <item target="dimen/rounded_corner_radius_bottom" value="@dimen/rounded_corner_radius_bottom" />
+    <item target="dimen/rounded_corner_content_padding" value="@dimen/rounded_corner_content_padding" />
+    <item target="dimen/status_bar_height_portrait" value="@dimen/status_bar_height_portrait" />
+    <item target="dimen/status_bar_height_landscape" value="@dimen/status_bar_height_landscape" />
+    <item target="string/config_mainBuiltInDisplayCutout" value="@string/config_mainBuiltInDisplayCutout" />
+    <item target="string/config_mainBuiltInDisplayCutoutRectApproximation" value="@string/config_mainBuiltInDisplayCutout" />
+</overlay>

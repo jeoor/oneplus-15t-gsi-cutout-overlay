@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M -40,0 L -40,135 L 40,135 L 40,0 Z</string>
+</resources>

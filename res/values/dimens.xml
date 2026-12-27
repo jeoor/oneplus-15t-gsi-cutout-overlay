@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="rounded_corner_radius">160px</dimen>
+    <dimen name="rounded_corner_radius_top">0dip</dimen>
+    <dimen name="rounded_corner_radius_bottom">0dip</dimen>
+    <dimen name="rounded_corner_content_padding">0dip</dimen>
+    <dimen name="status_bar_height_portrait">38.56dip</dimen>
+    <dimen name="status_bar_height_landscape">38.56dip</dimen>
+</resources>
