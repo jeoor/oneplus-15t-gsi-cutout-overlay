@@ -1,6 +1,6 @@
 id=gsi_cutout_overlay
 name=OnePlus 15T GSI Cutout Overlay
-version=1.0.4
-versionCode=5
+version=1.0.5
+versionCode=6
 author=kayro
 description=Android 17 GSI RRO for OnePlus 15T display corner and cutout resources.

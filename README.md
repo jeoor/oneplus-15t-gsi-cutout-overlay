@@ -4,24 +4,24 @@ KernelSU RRO for restoring the OnePlus 15T display corner, status-bar spacing, a
 
 ## Verified values
 
-Corner and cutout geometry use original ColorOS values. Status-bar height is adapted for this GSI: portrait 45dp (~135px) matches the cutout inset, while landscape 28dp (84px) matches the default height because the camera cutout rotates to the side. The portrait window already has a 135px cutout inset, so changing its resource does not visibly change the outer frame. After installing this release, verify the APK as provider with the lookup commands below.
+Status-bar heights and corner dimensions use physical px so density changes do not scale them. Portrait status-bar height is 156px (initial target centerline y=78px); landscape is 84px. The cutout path is symmetric around display center with x coordinates from -40px to 40px. Check its runtime bounds on the target GSI before claiming horizontal alignment. After installing this release, verify the APK as provider with the lookup commands below.
 
 | Resource | Value |
 | --- | --- |
 | `rounded_corner_radius` | `160px` |
-| `rounded_corner_radius_top` | `0dip` |
-| `rounded_corner_radius_bottom` | `0dip` |
-| `rounded_corner_content_padding` | `0dip` |
-| `status_bar_height_portrait` | `45.0dip` |
-| `status_bar_height_landscape` | `28.0dip` |
+| `rounded_corner_radius_top` | `160px` |
+| `rounded_corner_radius_bottom` | `160px` |
+| `rounded_corner_content_padding` | `0px` |
+| `status_bar_height_portrait` | `156px` |
+| `status_bar_height_landscape` | `84px` |
 | `config_mainBuiltInDisplayCutout` | `M -40,0 L -40,135 L 40,135 L 40,0 Z` |
 | `config_mainBuiltInDisplayCutoutRectApproximation` | same cutout path |
 
-The portrait value is normalized for the GSI 480 dpi scale; the landscape value stays at the 28dp default. Pixel-based corner radius and cutout coordinates remain unchanged. These values are device-specific; check another model before use.
+All listed dimension values are physical pixels. The cutout path is in native display coordinates, centered at x=0. At 1216px display width its expected bounding box is x=568..648. The 156px portrait height is a starting alignment value and must be checked on the target GSI. Values are device-specific.
 
 ## Install
 
-1. Download `GsiCutoutOverlay-KSU-v1.0.4.zip` from the Releases page.
+1. Download `GsiCutoutOverlay-KSU-v1.0.5.zip` from the Releases page.
 2. In KernelSU Manager, open **Modules**, choose **Install from storage**, and select the ZIP.
 3. Reboot the GSI.
 4. Verify the overlay and resolved value:

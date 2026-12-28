@@ -1,3 +1,9 @@
+## v1.0.5
+
+- Changed portrait and landscape status-bar heights to 156px and 84px to avoid logical-density scaling.
+- Set top and bottom corner radii explicitly to 160px and content padding to 0px.
+- Kept the native cutout path centered at x=0; GSI runtime bounds still need confirmation after installation.
+
 ## v1.0.4
 
 - Set portrait status-bar height to 45dp (135px at 480 dpi) to match the cutout. Set landscape height to 28dp, matching the GSI default 84px height and AOSP cutout guidance.
