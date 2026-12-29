@@ -1,3 +1,14 @@
+## v1.0.7
+
+- Replaced provisional 24px padding with a 74px physical inset derived from ColorOS's 21dp left status-bar padding at 560dpi.
+- Set portrait and landscape status-bar heights to 135px, matching ColorOS's 38.56dp values at 560dpi.
+- Restored 0px top/bottom radius resources; ColorOS runtime uses the 160px common radius for all four corners. The cutout path is unchanged.
+
+## v1.0.6
+
+- Changed rounded-corner content padding from 0px to 24px so the status-bar clock and icons keep a minimum inset from the 160px screen corners.
+- Kept the cutout path, corner radii, and status-bar height resources unchanged.
+
 ## v1.0.5
 
 - Changed portrait and landscape status-bar heights to 156px and 84px to avoid logical-density scaling.

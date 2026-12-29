@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <dimen name="rounded_corner_radius">160px</dimen>
-    <dimen name="rounded_corner_radius_top">160px</dimen>
-    <dimen name="rounded_corner_radius_bottom">160px</dimen>
-    <dimen name="rounded_corner_content_padding">0px</dimen>
-    <dimen name="status_bar_height_portrait">156px</dimen>
-    <dimen name="status_bar_height_landscape">84px</dimen>
+    <dimen name="rounded_corner_radius_top">0px</dimen>
+    <dimen name="rounded_corner_radius_bottom">0px</dimen>
+    <dimen name="rounded_corner_content_padding">74px</dimen>
+    <dimen name="status_bar_height_portrait">135px</dimen>
+    <dimen name="status_bar_height_landscape">135px</dimen>
 </resources>
